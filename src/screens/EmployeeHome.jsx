@@ -122,7 +122,7 @@ export default function EmployeeHome() {
               {/* Welcome */}
               <div className="li-welcome-block">
                 <span className="li-eyebrow">DERA GREENS · ASSOCIATE PORTAL</span>
-                <h1 className="li-welcome-title">Hello, {user?.name}</h1>
+                <h1 className="li-welcome-title">Hello,Admin</h1>
                 <p className="li-welcome-sub">
                   Access interactive layout maps, generate client quotations, and
                   log site visits.
